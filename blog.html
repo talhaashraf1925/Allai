@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="asset/Images/fvicon.JPG">
+    <title>Allaia</title>
+    <!-- Custom css cdn links -->
+    <link rel="stylesheet" href="asset/css/style.css">
+    <!-- Booststrap cdn link -->
+    <link rel="stylesheet" href="asset/css/bootstrap.css" />
+    <!-- font awesom cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Aos library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light  ">
+            <div class="container-fluid">
+                <img src="asset/Images/logoallaia.png" class="img-fluid ms-4" width="120px" alt="">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav  gap-5 py-2 mx-auto mb-2 mb-lg-0">
+
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                HOME
+                            </a>
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-secondary " href="index.html">Slider</a></li>
+                                <li><a class="dropdown-item text-secondary" href="videobg.html">Video background</a>
+                                </li>
+                                <li><a class="dropdown-item text-secondary" href="vertical.html">vertical Slider</a>
+                                </li>
+                                <li><a class="dropdown-item text-secondary" href="gdrp.html">GDPR Cookie Bar</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                PAGES
+                            </a>
+
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-secondary " href="gridfulwidth.html">Grid full
+                                        width</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                EXTRA PAGES
+                            </a>
+
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-secondary " href="gallery.html">Gallery</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">BLOG</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">BUY TEMPLATE</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+                <div class="text-white">
+                    <h6 class="ps-4">Need Help?</h6>
+                    <h6 class="fw-normal">+94 4423-23-21</h6>
+                </div>
+            </div>
+        </nav>
+        <!-- bottom-nav -->
+        <nav class="navbar navbar-light bg-light">
+            <div class="container-fluid">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <h5 class="offcanvas-title ms-3 text-secondary" id="offcanvasNavbarLabel">Categories</h5>
+                <form class="d-flex mx-auto w-50">
+                    <input class="form-control me-2" type="search" placeholder="Search over 10.000 Products"
+                        aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass text-dark fs-4"></i>
+                </form>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Collections</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Men</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Women</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Boys</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Girls</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Customized</a>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="nav-ic d-flex gap-3 fs-5 ">
+                    <i class="fa-solid fa-user "></i>
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <div class="main">
+        <!-- blogs section  -->
+        <section class="blogs py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="home-cat d-flex gap-1">
+                        <a href="#">Home</a>
+                        <i class="fa-solid fa-angle-right mt-1"></i>
+                        <a href="#">Category</a>
+                        <i class="fa-solid fa-angle-right mt-1"></i>
+                        <a href="#">Page Active</a>
+                    </div>
+                    <h3>Allaia Blog & News</h3>
+                    <div class="col-lg-9 col-md-12  col-sm-12 col-12">
+                        <div class="blog-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-1.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>Ea exerci option hendrerit</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-2.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>At usu sale dolorum offendit</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-3.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>Iusto nominavi petentium in</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-4.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>Assueverit concludaturque quo</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-5.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>Nec nihil menandri appellantur</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                                    <div id="container">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-6.jpg" class="image img-fluid">
+                                        </div>
+
+                                        <div class="overlay">
+                                            <div class="text">
+                                                <button class="btn rounded-pill bg-secondary-subtle ">Read more</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="blog-content pt-3 p-5">
+                                        <span>Category - 20 Nov. 2017</span>
+                                        <h5>Te congue everti his salutandi</h5>
+                                        <p>Quodsi sanctus pro eu, ne audire scripserit quo. Vel an enim offendit
+                                            salutandi,
+                                            in eos quod omnes epicurei, ex veri qualisque scriptorem mei.</p>
+                                    </div>
+                                    <div class="blog-det p-2">
+                                        <div class="row">
+                                            <div class="col-lg-10 mt-3">
+                                                <i class=" blog-user fa-solid fa-user me-2"></i>
+                                                <span>Admin</span>
+                                            </div>
+                                            <div class="col-lg-2 mt-3">
+                                                <i class="fa-regular fa-message ms-2"></i>
+                                                <span>20</span>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <nav aria-label="Page navigation example ">
+                                    <ul class="pagination mt-5 justify-content-center ">
+                                        <li class="page-item ">
+                                            <a class="page-link text-dark" href="#" aria-label="Previous">
+                                                <span aria-hidden="true">&laquo;</span>
+                                            </a>
+                                        </li>
+                                        <li class="page-item"><a class="page-link text-dark" href="#">1</a></li>
+                                        <li class="page-item"><a class="page-link text-dark" href="#">2</a></li>
+                                        <li class="page-item"><a class="page-link text-dark" href="#">3</a></li>
+                                        <li class="page-item">
+                                            <a class="page-link text-dark" href="#" aria-label="Next">
+                                                <span aria-hidden="true">&raquo;</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-3 col-md-12 col-sm-12 col-12 mt-4">
+                        <div class="form-group">
+                            <input type="text" name="search" id="search_blog" class="form-control"
+                                placeholder="Search..">
+                            <button type="submit" class="btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </div>
+                        <div class="latest-post">
+                            <h6>Latest Post</h6>
+                        </div>
+                        <div class="latest-content">
+                            <div class="row">
+                                <div class="col-lg-5 col-md-2 col-sm-5 col-5 mt-5">
+                                    <a href="#">
+                                        <div style="overflow: hidden;"> <img
+                                                src="asset/Images/videobackground/blog-5.jpg" style="height: 80px;"
+                                                class="img-fluid rounded-1" alt=""></div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-7  col-md-10 col-sm-7 col-7 mt-5">
+                                    <span>Category - 20 Nov. 2017</span>
+                                    <h6>Verear qualisque ex minimum...</h6>
+                                </div>
+                                <div class="col-lg-5 col-md-2 col-sm-5 col-5 mt-5">
+                                    <a href="#">
+                                        <div><img src="asset/Images/videobackground/blog-6.jpg" style="height: 80px;"
+                                                class="img-fluid rounded-1" alt=""></div>
+                                    </a>
+                                </div>
+                                <div class="col-lg-7  col-md-10 col-sm-7 col-7 mt-5">
+                                    <span>Category - 20 Nov. 2017</span>
+                                    <h6>Verear qualisque ex minimum...</h6>
+                                </div>
+                                <div class="col-lg-5 col-md-2 col-sm-5 col-5 mt-5">
+                                    <a href="#">
+                                        <div style="overflow: hidden;">
+                                            <img src="asset/Images/videobackground/blog-4.jpg" style="height: 80px;"
+                                                class="img-fluid rounded-1" alt="">
+                                        </div>
+
+                                    </a>
+                                </div>
+                                <div class="col-lg-7  col-md-10 col-sm-7 col-7 mt-5">
+                                    <span>Category - 20 Nov. 2017</span>
+                                    <h6>Verear qualisque ex minimum...</h6>
+                                </div>
+                                <div class="latest-post mt-5">
+                                    <h6>Catergories</h6>
+                                </div>
+                                <div class="col-lg-10 col-md-10 col-sm-10 col-10 mt-3">
+                                    <p>Food</p>
+
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-sm-2 col-2 mt-3">
+                                    <p>(20)</p>
+                                </div>
+                                <div class="col-lg-10 col-md-10 col-sm-10 col-10">
+                                    <p>Places to Visit</p>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-sm-2 col-2 ">
+                                    <p>(21)</p>
+                                </div>
+                                <div class="col-lg-10 col-md-10 col-sm-10 col-10 ">
+                                    <p>New Places</p>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-sm-2 col-2 ">
+                                    <p>(44)</p>
+                                </div>
+                                <div class="col-lg-10 col-md-10 col-sm-10 col-10 ">
+                                    <p>Suggestion and Guides</p>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-sm-2 col-2 ">
+                                    <p>(31)</p>
+                                </div>
+                                <div class="latest-post mt-5">
+                                    <h6>Popular Tags</h6>
+                                </div>
+
+                            </div>
+                            <div class="tags mt-5">
+                                <a href="#">Food</a>
+                                <a href="#">Bars</a>
+                                <a href="#">Cooktails</a>
+                                <a href="#">Shops</a>
+                                <a href="#">Best Offers</a>
+                                <a href="#">Transports</a>
+                                <a href="#">Restaurants</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- footer section -->
+    <footer class="py-4">
+        <div class="container-fluid">
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6 mt-5">
+                    <h6 class="pt-5">QUICK LINKS</h6>
+                    <ul>
+                        <li>
+                            <a href="#">About us</a>
+                        </li>
+                        <li>
+                            <a href="#">faq</a>
+                        </li>
+                        <li>
+                            <a href="#">Help</a>
+                        </li>
+                        <li>
+                            <a href="#">My account</a>
+                        </li>
+                        <li>
+                            <a href="#">Blog</a>
+                        </li>
+                        <li>
+                            <a href="#">Contacts</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6 mt-5">
+                    <h6 class="pt-5">CATERGORIES</h6>
+                    <ul>
+                        <li>
+                            <a href="#">Clothes</a>
+                        </li>
+                        <li>
+                            <a href="#">Electronics</a>
+                        </li>
+                        <li>
+                            <a href="#">Furniture</a>
+                        </li>
+                        <li>
+                            <a href="#">Glasses</a>
+                        </li>
+                        <li>
+                            <a href="#">Shoes</a>
+                        </li>
+                        <li>
+                            <a href="#">Watches</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6 mt-5">
+                    <h6 class="pt-5">CATERGORIES</h6>
+                    <div class="cate-detail ms-5 mt-3">
+                        <div class="row">
+                            <div class="col-md-1">
+                                <i class="fa-solid fa-house"></i>
+                            </div>
+                            <div class="col-md-11">
+                                <span>97845 Baker st. 567 <br>
+                                    Los Angeles - US</span>
+                            </div>
+                            <div class="col-md-1">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div class="col-md-11">
+                                <span>+94 423-23-221</span>
+                            </div>
+                            <div class="col-md-1">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="col-md-11">
+                                <a href="info@allaia.com">info@allaia.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6 mt-5">
+                    <h6 class="pt-5">KEEP IN TOUCH</h6>
+                    <div class="row">
+                        <div class="col-lg-12 ">
+                            <input type="email" placeholder="Your Email" class="rounded-0">
+                            <i class="fa-solid fa-angles-right angle text-white"></i>
+                            <div class="soical-icons ">
+                                <h5 class="pt-5">Follow Us</h5>
+                                <i class="fa-brands fa-facebook"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                                <i class="fa-brands fa-tiktok"></i>
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+    <!-- section footerbottom -->
+    <section class="footer-bottom">
+        <div class="container-fluid">
+            <div class=" row  py-4">
+                <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                    <ul class="d-flex gap-2">
+                        <li>
+                            <div class="styled-select lang-selector">
+                                <select>
+                                    <option value="English" selected="">English</option>
+                                    <option value="French">French</option>
+                                    <option value="Spanish">Spanish</option>
+                                    <option value="Russian">Russian</option>
+                                </select>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="styled-select currency-selector">
+                                <select>
+                                    <option value="US Dollars" selected="">US Dollars</option>
+                                    <option value="Euro">Euro</option>
+                                </select>
+                            </div>
+                        </li>
+                        <li>
+                            <img src="asset/Images/footerb/cards_all (1).svg" class="img-fluid">
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-12 col-sm-12 col-12"></div>
+                <div class="col-lg-4 col-md-12 col-sm-12 col-12">
+                    <ul class="d-flex gap-2">
+                        <li>
+                            Terms and Conditions
+                        </li> |
+                        <li>
+                            Privacy
+                        </li> |
+                        <li>
+                            © 2024 Allaia
+                        </li> |
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+    
+    <!-- ==== js dependencies start ==== -->
+    <!-- jquery  -->
+    <script src="asset/js/jquery.min.js"></script>
+    <!-- gsap  -->
+    <script src="asset/js/gsap.min.js"></script>
+    <!-- gsap scroll trigger -->
+    <script src="asset/js/ScrollTrigger.min.js"></script>
+    <!-- lenis  -->
+    <script src="asset/js/lenis.min.js"></script>
+    <!-- gsap split text -->
+    <script src="asset/js/SplitText.min.js"></script>
+    <!-- tilt js -->
+    <script src="asset/js/vanilla-tilt.js"></script>
+    <!-- scroll magic -->
+    <script src="asset/js/ScrollMagic.min.js"></script>
+    <!-- animation.gsap -->
+    <script src="asset/js/animation.gsap.min.js"></script>
+    <!-- gsap customization  -->
+    <script src="asset/js/gsap-customization.js"></script>
+    <!-- apex chart  -->
+    <script src="asset/js/apexcharts.js"></script>
+    <!-- swiper js -->
+    <script src="asset/js/swiper-bundle.min.js"></script>
+    <!-- magnific popup  -->
+    <script src="asset/js/magnific-popup.js_1.1.0_jquery.magnific-popup.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+    <!-- main js  -->
+    <script src="asset/js/main.js"></script>
+    <!-- Aos -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % 4;
+            showSlide(currentIndex);
+        }
+
+        setInterval(nextSlide, 2000);
+    </script>
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
